@@ -8,7 +8,9 @@ A deterministic one-sentence prediction for 2027, built by an AI agent for make.
 
 ## Run
 
-
+```sh
+python3.13 main.py
+```
 
 ---
 
